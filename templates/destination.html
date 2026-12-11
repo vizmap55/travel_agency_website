@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- 이 파일은 npm run build 가 templates/destination.html 과 js/data.js 로 만듭니다. 내용은 js/data.js 에서 고치세요. -->
+<html lang="ko" style="--tint:{{tint}}">
+<head>
+  <!-- @head -->
+  <!-- @/head -->
+</head>
+<body class="page-destination">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- @header -->
+  <!-- @/header -->
+
+  <main id="main" data-destination="{{id}}" data-view="{{view}}">
+{{content}}
+  </main>
+
+  <!-- @footer -->
+  <!-- @/footer -->
+
+  <script src="js/data.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/destination-view.js"></script>
+  <script src="js/destination.js"></script>
+</body>
+</html>

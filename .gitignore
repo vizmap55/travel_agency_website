@@ -1,0 +1,19 @@
+# 의존성 (npm install 로 받음)
+node_modules/
+
+# 원본 사진·영상과 글꼴 원본: 용량이 커서 올리지 않습니다.
+# 사이트가 쓰는 결과물(assets/)은 저장소에 들어 있습니다.
+pictures/
+tools/fonts-src/
+
+# 로그와 점검 보고서
+*.log
+lighthouse*.html
+lighthouse*.json
+
+# 운영체제·편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

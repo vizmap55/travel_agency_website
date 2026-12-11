@@ -1,0 +1,63 @@
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo logo--footer" href="index.html"><span class="logo__mark">TRIP</span><span class="sr-only"> 홈</span></a>
+          <p>한 시즌에 다섯 곳만 준비하는 소규모 여행사</p>
+          <ul class="site-footer__grains" aria-label="다섯 가지 결">
+{{footerGrains}}
+          </ul>
+        </div>
+        <nav class="site-footer__nav" aria-label="푸터 메뉴">
+          <div>
+            <h2>여행지</h2>
+            <ul>
+{{footerDests}}
+            </ul>
+          </div>
+          <div>
+            <h2>고객 지원</h2>
+            <ul>
+              <li><a href="reservation.html">예약 확인</a></li>
+              <li><a href="faq.html">자주 묻는 질문</a></li>
+              <li><a href="{{home}}#consult">상담 신청</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>회사</h2>
+            <ul>
+              <li><a href="{{home}}#about">TRIP 소개</a></li>
+              <li><a href="how.html">여행 방식</a></li>
+              <li><a href="reviews.html">다녀온 분들의 후기</a></li>
+              <li><a href="mailto:{{email}}">제휴 문의</a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="site-footer__cs">
+          <h2>고객센터</h2>
+          <a class="site-footer__tel" href="tel:{{tel}}">{{phone}}</a>
+          <p>{{hours}}<br>주말·공휴일 휴무</p>
+          <p>{{emergency}}</p>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <ul class="site-footer__policy">
+          <li><a href="terms.html">이용약관</a></li>
+          <li><a href="privacy.html"><strong>개인정보 처리방침</strong></a></li>
+          <li><a href="terms.html#overseas">여행약관</a></li>
+          <li><button type="button" data-policy="business">사업자 정보 확인</button></li>
+        </ul>
+        <ul class="site-footer__biz">
+          <li>{{legalName}}</li>
+          <li>대표 {{ceo}}</li>
+          <li>사업자등록번호 {{bizNo}}</li>
+          <li>통신판매업신고 {{mailOrderNo}}</li>
+          <li>관광사업등록 {{tourNo}} (종합여행업)</li>
+          <li>{{address}}</li>
+          <li>{{insurance}}</li>
+          <li>{{planInsurance}}</li>
+        </ul>
+        <p class="site-footer__copy">© <span data-year>{{year}}</span> TRIP. 사이트의 사진과 글을 허락 없이 쓸 수 없습니다.</p>
+      </div>
+    </div>
+  </footer>

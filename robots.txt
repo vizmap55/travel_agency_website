@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /booking.html
+Disallow: /reservation.html
+
+Sitemap: https://www.trip-travel.co.kr/sitemap.xml

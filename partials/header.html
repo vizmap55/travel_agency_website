@@ -1,0 +1,42 @@
+  <header class="site-header{{headerClass}}" data-header>
+    <div class="site-header__inner container">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">TRIP</span><span class="sr-only"> 홈</span>
+      </a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb__list">
+          <li class="gnb__item gnb__item--has-sub">
+            <a class="gnb__link" href="{{home}}#destinations">여행지</a>
+            <div class="gnb__sub">
+{{gnbCards}}
+            </div>
+          </li>
+          <li class="gnb__item"><a class="gnb__link" href="how.html"{{curHow}}>여행 방식</a></li>
+          <li class="gnb__item"><a class="gnb__link" href="reviews.html"{{curReviews}}>후기</a></li>
+          <li class="gnb__item"><a class="gnb__link" href="faq.html"{{curFaq}}>자주 묻는 질문</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__util">
+        <a class="util-link" href="reservation.html"{{curRes}}>예약 확인</a>
+        <a class="btn btn--sm btn--header" href="{{home}}#consult">상담 신청</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="메뉴 열기"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__nav" aria-label="모바일 메뉴">
+      <p class="mobile-menu__label">여행지</p>
+{{mobileDests}}
+      <ul class="mobile-menu__links">
+        <li><a href="how.html"{{curHow}}>여행 방식</a></li>
+        <li><a href="reviews.html"{{curReviews}}>후기</a></li>
+        <li><a href="faq.html"{{curFaq}}>자주 묻는 질문</a></li>
+        <li><a href="reservation.html"{{curRes}}>예약 확인</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--primary btn--block" href="{{home}}#consult">상담 신청</a>
+      <a class="mobile-menu__tel" href="tel:{{tel}}">전화 상담 {{phone}}</a>
+    </div>
+  </div>
